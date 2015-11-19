@@ -1,9 +1,9 @@
 * Add HTML templates
-* Allow copy tag-link on tag generator page
-* Sort headers
+* ~~Allow copy tag-link on tag generator page~~
+* ~~Sort headers~~
 * Exclude information from headers
-** User-agent to OS browser
-** X-Appengine-* to countries, cities and points on map
+  * User-agent to OS browser
+  * X-Appengine-* to countries, cities and points on map
 * Write instructons
 * Write browser plugin
 * Make design

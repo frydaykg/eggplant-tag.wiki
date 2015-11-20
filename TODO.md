@@ -10,6 +10,6 @@
 * Add named tags with description
 * Add statistics to tags
 * Allow request delete
-* Simplify image response
+* ~~Simplify image response~~
 
 

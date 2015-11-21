@@ -9,7 +9,7 @@
 * Make design
 * Add named tags with description
 * Add statistics to tags
-* Allow request delete
+* ~~Allow request delete~~
 * ~~Simplify image response~~
 
 

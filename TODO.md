@@ -1,4 +1,4 @@
-* Add HTML templates
+* ~~Add HTML templates~~
 * ~~Allow copy tag-link on tag generator page~~
 * ~~Sort headers~~
 * Exclude information from headers

@@ -1,6 +1,7 @@
 * ~~Add HTML templates~~
 * ~~Allow copy tag-link on tag generator page~~
 * ~~Sort headers~~
+* Not evaluate headers. Store it correctly
 * Exclude information from headers and  remote address
   * User-agent to OS browser
   * X-Appengine-* to countries, cities and points on map

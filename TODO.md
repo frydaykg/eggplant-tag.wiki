@@ -4,7 +4,7 @@
 * Not evaluate headers. Store it correctly
 * Exclude information from headers and  remote address
   * User-agent to OS browser
-  * X-Appengine-* to countries, cities and points on map
+  * ~~X-Appengine-* to countries, cities and~~ points on map
   * ISP
 * Send Email on tag request
 * Not store tag owner's requests

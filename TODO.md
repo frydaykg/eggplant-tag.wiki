@@ -15,5 +15,5 @@
 * Add statistics to tags
 * ~~Allow request delete~~
 * ~~Simplify image response~~
-
+* Change project structure
 
